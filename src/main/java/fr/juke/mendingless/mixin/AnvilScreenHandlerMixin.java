@@ -21,13 +21,14 @@ public abstract class AnvilScreenHandlerMixin extends ForgingScreenHandler {
     public AnvilScreenHandlerMixin(@Nullable ScreenHandlerType<?> type, int syncId, PlayerInventory playerInventory, ScreenHandlerContext context) {
         super(type, syncId, playerInventory, context);
     }
+
     @ModifyArg(
             method = "updateResult",
             at = @At(value = "INVOKE", target = "Lnet/minecraft/enchantment/EnchantmentHelper;set(Ljava/util/Map;Lnet/minecraft/item/ItemStack;)V"),
             index = 0
     )
     public Map ona(Map value) {
-        if(Mendingless.isMendingless(this.input.getStack(0)) || Mendingless.isMendingless(this.input.getStack(1))) {
+        if (Mendingless.isMendingless(this.input.getStack(0)) || Mendingless.isMendingless(this.input.getStack(1))) {
             value.remove(Enchantments.MENDING);
         }
         return value;

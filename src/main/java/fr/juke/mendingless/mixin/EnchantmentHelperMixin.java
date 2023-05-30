@@ -24,7 +24,7 @@ public class EnchantmentHelperMixin {
             at = @At("RETURN"), locals = LocalCapture.CAPTURE_FAILEXCEPTION
     )
     private static void changeList(int power, ItemStack stack, boolean treasureAllowed, CallbackInfoReturnable<List<EnchantmentLevelEntry>> cir, List list) {
-        if(Mendingless.isMendingless(stack.getItem())) {
+        if (Mendingless.isMendingless(stack.getItem())) {
             list.remove(Enchantments.MENDING);
         }
     }

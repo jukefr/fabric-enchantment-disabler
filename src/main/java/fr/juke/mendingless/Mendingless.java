@@ -12,6 +12,13 @@ public class Mendingless implements ModInitializer {
 
     static List<Item> mendinglessItems = new ArrayList<>();
 
+    public static boolean isMendingless(ItemStack stack) {
+        return isMendingless(stack.getItem());
+    }
+
+    public static boolean isMendingless(Item item) {
+        return mendinglessItems.contains(item);
+    }
 
     @Override
     public void onInitialize() {
@@ -84,13 +91,5 @@ public class Mendingless implements ModInitializer {
         mendinglessItems.add(Items.WARPED_FUNGUS_ON_A_STICK);
         mendinglessItems.add(Items.FLINT_AND_STEEL);
         mendinglessItems.add(Items.TURTLE_HELMET);
-    }
-
-    public static boolean isMendingless(ItemStack stack) {
-        return isMendingless(stack.getItem());
-    }
-
-    public static boolean isMendingless(Item item) {
-        return mendinglessItems.contains(item);
     }
 }
