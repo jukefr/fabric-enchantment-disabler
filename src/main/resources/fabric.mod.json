@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "id": "mendinglessnetherite",
+  "id": "mendingless",
   "version": "${version}",
-  "name": "MendinglessNetherite",
-  "description": "This Mod removes Mending from Netherite",
+  "name": "Mendingless",
+  "description": "This Mod removes Mending",
   "authors": [
-    "Louis"
+    "catpissbonghits"
   ],
   "contact": {},
   "license": "MIT",
-  "icon": "assets/MendinglessNetherite/icon.png",
+  "icon": "assets/Mendingless/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": [
-      "de.louis.mendinglessnetherite.MendinglessNetherite"
+      "fr.juke.mendingless.Mendingless"
     ]
   },
   "mixins": [
-    "MendinglessNetherite.mixins.json"
+    "Mendingless.mixins.json"
   ],
   "depends": {
     "fabricloader": ">=0.14.13",

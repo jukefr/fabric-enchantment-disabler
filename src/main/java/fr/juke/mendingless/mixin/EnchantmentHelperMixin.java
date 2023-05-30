@@ -1,6 +1,6 @@
-package de.louis.mendinglessnetherite.mixin;
+package fr.juke.mendingless.mixin;
 
-import de.louis.mendinglessnetherite.MendinglessNetherite;
+import fr.juke.mendingless.Mendingless;
 import net.minecraft.enchantment.EnchantmentHelper;
 import net.minecraft.enchantment.EnchantmentLevelEntry;
 import net.minecraft.enchantment.Enchantments;
@@ -24,7 +24,7 @@ public class EnchantmentHelperMixin {
             at = @At("RETURN"), locals = LocalCapture.CAPTURE_FAILEXCEPTION
     )
     private static void changeList(int power, ItemStack stack, boolean treasureAllowed, CallbackInfoReturnable<List<EnchantmentLevelEntry>> cir, List list) {
-        if(MendinglessNetherite.isNetherite(stack.getItem())) {
+        if(Mendingless.isMendingless(stack.getItem())) {
             list.remove(Enchantments.MENDING);
         }
     }
