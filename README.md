@@ -15,15 +15,18 @@ The strings that you need to use for the names are the **Translation Strings**
   "configVersion": 1,
   "debugAllAvailableEnchantments": false,
   "debugAllAvailableItems": false,
-  "disabledEnchantmentIds": [
+  "disabledEnchantments": [
     "enchantment.minecraft.mending",
-    "enchantment.minecraft.unbreaking"
+    "enchantment.minecraft.unbreaking",
+    "enchantment.minecraft.efficiency"
   ],
-  "applyToItems": [
+  "disableOnItems": [
     "item.minecraft.netherite_sword",
     "item.minecraft.netherite_pickaxe",
     "item.minecraft.netherite_axe",
-    "item.minecraft.netherite_shovel"
+    "item.minecraft.netherite_shovel",
+    "item.minecraft.netherite_hoe",
+    "item.minecraft.netherite_helmet",
     // [...]
   ]
 }
