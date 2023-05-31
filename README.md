@@ -29,6 +29,8 @@ The strings that you need to use for the names are the **Translation Strings**
 }
 ```
 
+By the way, in its current state this will not check for stuff that is not allowed already present in inventories, it only applies to new items and enchanting attempts.
+
 ## Debugging
 
 You can toggle `debugAllAvailableEnchantments` and `debugAllAvailableItems` to true to see all available enchantments and items in the server logs.
