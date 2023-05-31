@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "id": "mendingless",
+  "id": "fabric-enchantment-disabler",
   "version": "${version}",
-  "name": "Mendingless",
-  "description": "This Mod removes Mending",
+  "name": "Fabric Enchantment Disabler",
+  "description": "Disables enchantments on items.",
   "authors": [
     "catpissbonghits"
   ],
   "contact": {},
   "license": "MIT",
-  "icon": "assets/Mendingless/icon.png",
+  "icon": "assets/FabricEnchantmentDisabler/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": [
-      "fr.juke.mendingless.Mendingless"
+      "fr.juke.FabricEnchantmentDisabler.FabricEnchantmentDisabler"
     ]
   },
   "mixins": [
-    "Mendingless.mixins.json"
+    "FabricEnchantmentDisabler.mixins.json"
   ],
   "depends": {
     "fabricloader": ">=0.14.13",

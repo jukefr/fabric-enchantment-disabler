@@ -1,7 +1,6 @@
-package fr.juke.mendingless.mixin;
+package fr.juke.FabricEnchantmentDisabler.mixin;
 
-import fr.juke.mendingless.Mendingless;
-import net.minecraft.enchantment.Enchantments;
+import fr.juke.FabricEnchantmentDisabler.FabricEnchantmentDisabler;
 import net.minecraft.entity.player.PlayerInventory;
 import net.minecraft.screen.AnvilScreenHandler;
 import net.minecraft.screen.ForgingScreenHandler;
@@ -28,8 +27,10 @@ public abstract class AnvilScreenHandlerMixin extends ForgingScreenHandler {
             index = 0
     )
     public Map ona(Map value) {
-        if (Mendingless.isMendingless(this.input.getStack(0)) || Mendingless.isMendingless(this.input.getStack(1))) {
-            value.remove(Enchantments.MENDING);
+        if (FabricEnchantmentDisabler.hasDisabledEnchantments(this.input.getStack(0)) || FabricEnchantmentDisabler.hasDisabledEnchantments(this.input.getStack(1))) {
+            FabricEnchantmentDisabler.disabledEnchantments.forEach(
+                    value::remove
+            );
         }
         return value;
     }

@@ -1,4 +1,34 @@
-# Mendingless
-This Mod simply removes the ability to add Mending on fabric server side 1.18.2
+# Fabric Enchantment Disabler
 
-see https://code.juke.fr/kay/Mendingless/releases for downloads
+<a href='https://www.curseforge.com/minecraft/mc-mods/fabric-api'><img src='https://code.juke.fr/kay/fabric-tab/raw/commit/6193b677d769bb0d590ac02fe173f9749489ddf7/resources/fabric-api.png' width="150" alt="fabric-api logo"></a>
+
+**Note: this mod is server side only and won't work on clients**
+
+This mod allows you to disable specific enchantments for specific items on fabric server side
+
+The config file is located in the config directory (`config/fabric-enchantment-disabler.jsonc`) and looks like this:
+
+The strings that you need to use for the names are the **Translation Strings**
+
+```JSONC
+{
+  "configVersion": 1,
+  "debugAllAvailableEnchantments": false,
+  "debugAllAvailableItems": false,
+  "disabledEnchantmentIds": [
+    "enchantment.minecraft.mending",
+    "enchantment.minecraft.unbreaking"
+  ],
+  "applyToItems": [
+    "item.minecraft.netherite_sword",
+    "item.minecraft.netherite_pickaxe",
+    "item.minecraft.netherite_axe",
+    "item.minecraft.netherite_shovel"
+    // [...]
+  ]
+}
+```
+
+## Debugging
+
+You can toggle `debugAllAvailableEnchantments` and `debugAllAvailableItems` to true to see all available enchantments and items in the server logs.

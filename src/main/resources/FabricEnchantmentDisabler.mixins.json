@@ -1,7 +1,7 @@
 {
   "required": true,
   "minVersion": "0.8",
-  "package": "fr.juke.mendingless.mixin",
+  "package": "fr.juke.FabricEnchantmentDisabler.mixin",
   "compatibilityLevel": "JAVA_17",
   "mixins": [
     "AnvilScreenHandlerMixin",

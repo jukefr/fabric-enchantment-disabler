@@ -1,9 +1,8 @@
-package fr.juke.mendingless.mixin;
+package fr.juke.FabricEnchantmentDisabler.mixin;
 
-import fr.juke.mendingless.Mendingless;
+import fr.juke.FabricEnchantmentDisabler.FabricEnchantmentDisabler;
 import net.minecraft.enchantment.EnchantmentHelper;
 import net.minecraft.enchantment.EnchantmentLevelEntry;
-import net.minecraft.enchantment.Enchantments;
 import net.minecraft.item.ItemStack;
 import org.spongepowered.asm.mixin.Debug;
 import org.spongepowered.asm.mixin.Mixin;
@@ -24,8 +23,10 @@ public class EnchantmentHelperMixin {
             at = @At("RETURN"), locals = LocalCapture.CAPTURE_FAILEXCEPTION
     )
     private static void changeList(int power, ItemStack stack, boolean treasureAllowed, CallbackInfoReturnable<List<EnchantmentLevelEntry>> cir, List list) {
-        if (Mendingless.isMendingless(stack.getItem())) {
-            list.remove(Enchantments.MENDING);
+        if (FabricEnchantmentDisabler.hasDisabledEnchantments(stack.getItem())) {
+            FabricEnchantmentDisabler.disabledEnchantments.forEach(
+                    list::remove
+            );
         }
     }
 
