@@ -1,6 +1,9 @@
 # Fabric Enchantment Disabler
 
-<a href='https://www.curseforge.com/minecraft/mc-mods/fabric-api'><img src='https://code.juke.fr/kay/fabric-tab/raw/commit/6193b677d769bb0d590ac02fe173f9749489ddf7/resources/fabric-api.png' width="150" alt="fabric-api logo"></a>
+![Fabric](https://img.shields.io/badge/Fabric-Server--side-DBD0B4?style=flat-square)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+[![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](https://github.com/jukefr/fabric-enchantment-disabler/blob/main/LICENSE)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/cmoswipe)
 
 **Note: this mod is server side only and won't work on clients**
 
